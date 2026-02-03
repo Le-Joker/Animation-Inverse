@@ -1,0 +1,2 @@
+# Python dependencies for build system
+# No external dependencies needed for the build script itself

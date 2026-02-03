@@ -1,0 +1,49 @@
+# Build folders
+build/
+*.exe
+*.obj
+*.o
+*.log
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# ImGui config
+imgui.ini
+
+# CMake and other build system files
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+Makefile
+*.sln
+*.vcxproj*
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# Ignore third-party build outputs (keep source)
+thirdparty/**/build/
+thirdparty/**/bin/
+thirdparty/**/obj/
+
+# Ignore SDL and ImGui build outputs
+SDL3/build/
+imgui/build/
+
+# Ignore everything in build except .gitkeep (if you want to keep the folder)
+!build/.gitkeep
